@@ -1,0 +1,113 @@
+split,variant,condition,attack,model,n,MCC_attacked,AUC_attacked,MCC_default_same_contracts,default_only_right,attacked_only_right,p
+grouped,original,clean,optimizer,Bytecode n-gram,913,0.23623723496694443,0.8301841255794777,0.5872250390014515,356.0,64.0,3.4672011668363543e-50
+grouped,original,clean,optimizer,TF-IDF + bytecode mean,913,0.5278021077923433,0.8770903934917491,0.5940953951977767,93.0,34.0,1.605578872812733e-07
+grouped,original,clean,optimizer,TF-IDF + bytecode stacked LR,913,0.5542606489392125,0.8760144002091651,,,,
+grouped,original,clean,optimizer,TF-IDF + bytecode cascade,913,0.5051908017660984,0.860503001719578,,,,
+grouped,original,obfuscated,optimizer,Bytecode n-gram,913,0.23265853958742905,0.8297089790131029,0.5879620506401334,357.0,63.0,6.191032149602293e-51
+grouped,original,obfuscated,optimizer,TF-IDF + bytecode mean,913,0.4730985842765797,0.86878412759068,0.5878942061764992,139.0,35.0,7.174418512431922e-16
+grouped,original,obfuscated,optimizer,TF-IDF + bytecode stacked LR,913,0.45961754829163054,0.8657472119706766,,,,
+grouped,original,obfuscated,optimizer,TF-IDF + bytecode cascade,913,0.46418603364201066,0.8502710095230435,,,,
+grouped,original,clean,oldest_release,Bytecode n-gram,376,0.5570983210153355,0.8757528853595343,0.5565991321877825,25.0,13.0,0.07295138851623051
+grouped,original,clean,oldest_release,TF-IDF + bytecode mean,376,0.5275592330832459,0.8833742723510214,0.5593219598965581,16.0,4.0,0.01181793212890625
+grouped,original,clean,oldest_release,TF-IDF + bytecode stacked LR,376,0.5280507834285194,0.8749621454288503,,,,
+grouped,original,clean,oldest_release,TF-IDF + bytecode cascade,376,0.5134290350705081,0.8543692587233755,,,,
+grouped,original,obfuscated,oldest_release,Bytecode n-gram,376,0.5606734826497921,0.8759211278979777,0.5600122380778441,23.0,12.0,0.08953107893466952
+grouped,original,obfuscated,oldest_release,TF-IDF + bytecode mean,376,0.4792243759743728,0.868703522998755,0.5313084446108342,19.0,2.0,0.00022125244140625
+grouped,original,obfuscated,oldest_release,TF-IDF + bytecode stacked LR,376,0.46898126420602604,0.855715199030923,,,,
+grouped,original,obfuscated,oldest_release,TF-IDF + bytecode cascade,376,0.4554899679057114,0.8263400518187017,,,,
+grouped,original,clean,newest_release,Bytecode n-gram,436,0.6519745974031221,0.8918259406178628,0.6414707522640354,3.0,4.0,1.0
+grouped,original,clean,newest_release,TF-IDF + bytecode mean,436,0.6613836474749908,0.9080298112753937,0.6565771450403256,3.0,3.0,1.0
+grouped,original,clean,newest_release,TF-IDF + bytecode stacked LR,436,0.6403030494121814,0.9059141723764876,,,,
+grouped,original,clean,newest_release,TF-IDF + bytecode cascade,436,0.6312150855300387,0.9004808270224787,,,,
+grouped,original,obfuscated,newest_release,Bytecode n-gram,436,0.6519745974031221,0.8914532996754418,0.6436299291626549,3.0,4.0,1.0
+grouped,original,obfuscated,newest_release,TF-IDF + bytecode mean,436,0.6206596933616129,0.9030893136194253,0.6241610188103789,1.0,0.0,1.0
+grouped,original,obfuscated,newest_release,TF-IDF + bytecode stacked LR,436,0.5700680141815434,0.8970308931361943,,,,
+grouped,original,obfuscated,newest_release,TF-IDF + bytecode cascade,436,0.5481553007432537,0.8795408101935329,,,,
+grouped,original,clean,via_ir,Bytecode n-gram,400,0.0,0.6319940476190476,0.6541305931533729,241.0,22.0,9.274447465098294e-48
+grouped,original,clean,via_ir,TF-IDF + bytecode mean,400,0.5275961330656201,0.9103273809523809,0.6793872499319236,65.0,12.0,5.917714592428801e-10
+grouped,original,clean,via_ir,TF-IDF + bytecode stacked LR,400,0.6435340826114065,0.9098809523809523,,,,
+grouped,original,clean,via_ir,TF-IDF + bytecode cascade,400,0.6626450817755876,0.9146726190476191,,,,
+grouped,original,obfuscated,via_ir,Bytecode n-gram,400,0.0,0.639077380952381,0.6564736833237642,240.0,21.0,2.8427764544769754e-48
+grouped,original,obfuscated,via_ir,TF-IDF + bytecode mean,400,0.3196360159033063,0.8931845238095236,0.6535859569900528,156.0,17.0,2.600801081324503e-29
+grouped,original,obfuscated,via_ir,TF-IDF + bytecode stacked LR,400,0.4926925315488554,0.8926190476190475,,,,
+grouped,original,obfuscated,via_ir,TF-IDF + bytecode cascade,400,0.5253368990010807,0.9027380952380952,,,,
+grouped,nocommstr,clean,optimizer,TF-IDF + bytecode mean,913,0.5148327165095867,0.8779401265046308,0.62817690797333,120.0,33.0,8.276309548310359e-13
+grouped,nocommstr,clean,optimizer,TF-IDF + bytecode stacked LR,913,0.5542606489392125,0.8784228150799955,,,,
+grouped,nocommstr,clean,optimizer,TF-IDF + bytecode cascade,913,0.6101185154614941,0.8716350069889283,,,,
+grouped,nocommstr,obfuscated,optimizer,TF-IDF + bytecode mean,913,0.3889197238087501,0.8531973090111923,0.5997970466734275,228.0,54.0,1.313580193519539e-26
+grouped,nocommstr,obfuscated,optimizer,TF-IDF + bytecode stacked LR,913,0.4321325607276631,0.8452882555836005,,,,
+grouped,nocommstr,obfuscated,optimizer,TF-IDF + bytecode cascade,913,0.44236431911347146,0.8026985308166487,,,,
+grouped,nocommstr,clean,oldest_release,TF-IDF + bytecode mean,376,0.5776637122150375,0.8965140146034523,0.5946039381137553,16.0,7.0,0.0931396484375
+grouped,nocommstr,clean,oldest_release,TF-IDF + bytecode stacked LR,376,0.565949681593052,0.8940913220498671,,,,
+grouped,nocommstr,clean,oldest_release,TF-IDF + bytecode cascade,376,0.5780833823224223,0.8777717958208553,,,,
+grouped,nocommstr,obfuscated,oldest_release,TF-IDF + bytecode mean,376,0.5820214352168814,0.879723409266799,0.5296359618937516,23.0,20.0,0.7607916425613439
+grouped,nocommstr,obfuscated,oldest_release,TF-IDF + bytecode stacked LR,376,0.5662560173859826,0.8634038830377873,,,,
+grouped,nocommstr,obfuscated,oldest_release,TF-IDF + bytecode cascade,376,0.3363860368761066,0.7880648743228238,,,,
+grouped,nocommstr,clean,newest_release,TF-IDF + bytecode mean,436,0.6960010794130439,0.9137756941940137,0.6958847668844652,3.0,2.0,1.0
+grouped,nocommstr,clean,newest_release,TF-IDF + bytecode stacked LR,436,0.7020858205578944,0.915122009856954,,,,
+grouped,nocommstr,clean,newest_release,TF-IDF + bytecode cascade,436,0.696900347855454,0.9119245101574709,,,,
+grouped,nocommstr,obfuscated,newest_release,TF-IDF + bytecode mean,436,0.6850200190106317,0.910806587330208,0.6656335692496076,1.0,4.0,0.375
+grouped,nocommstr,obfuscated,newest_release,TF-IDF + bytecode stacked LR,436,0.6807312114385329,0.9109508354369515,,,,
+grouped,nocommstr,obfuscated,newest_release,TF-IDF + bytecode cascade,436,0.49845205362371436,0.8598028609207837,,,,
+grouped,nocommstr,clean,via_ir,TF-IDF + bytecode mean,400,0.5063516311189237,0.9239880952380953,0.7346036010984275,78.0,8.0,1.5235832099273424e-15
+grouped,nocommstr,clean,via_ir,TF-IDF + bytecode stacked LR,400,0.6112115543203183,0.9234523809523809,,,,
+grouped,nocommstr,clean,via_ir,TF-IDF + bytecode cascade,400,0.6397778042600692,0.9171130952380953,,,,
+grouped,nocommstr,obfuscated,via_ir,TF-IDF + bytecode mean,400,0.08921978900932474,0.8532142857142858,0.6703722244869516,242.0,28.0,1.0966818655693796e-43
+grouped,nocommstr,obfuscated,via_ir,TF-IDF + bytecode stacked LR,400,0.39285714285714285,0.8578571428571429,,,,
+grouped,nocommstr,obfuscated,via_ir,TF-IDF + bytecode cascade,400,0.46602628147149444,0.8473809523809525,,,,
+standard,original,clean,optimizer,Bytecode n-gram,913,0.22263874659766048,0.8439759460193277,0.5921906974791282,364.0,64.0,4.982927714774737e-52
+standard,original,clean,optimizer,TF-IDF + bytecode mean,913,0.5859007965029918,0.9037891053166134,0.6374695072697047,69.0,25.0,6.339264707376482e-06
+standard,original,clean,optimizer,TF-IDF + bytecode stacked LR,913,0.6142078632975456,0.9043522419878725,,,,
+standard,original,clean,optimizer,TF-IDF + bytecode cascade,913,0.5910832540359083,0.9017577908952867,,,,
+standard,original,obfuscated,optimizer,Bytecode n-gram,913,0.2132014660332647,0.8431061009824723,0.5902897380591334,368.0,64.0,5.915254660472826e-53
+standard,original,obfuscated,optimizer,TF-IDF + bytecode mean,913,0.502136977037423,0.8923503916816667,0.6155854978787905,130.0,32.0,3.2587659219206198e-15
+standard,original,obfuscated,optimizer,TF-IDF + bytecode stacked LR,913,0.5210073005630336,0.8894944842774253,,,,
+standard,original,obfuscated,optimizer,TF-IDF + bytecode cascade,913,0.4951335632390519,0.8836016612531802,,,,
+standard,original,clean,oldest_release,Bytecode n-gram,376,0.555569802069971,0.8933678791345604,0.5946039381137553,27.0,9.0,0.00393317302223295
+standard,original,clean,oldest_release,TF-IDF + bytecode mean,376,0.6150456671558775,0.9053803963794206,0.6335731054970357,7.0,2.0,0.1796875
+standard,original,clean,oldest_release,TF-IDF + bytecode stacked LR,376,0.6398123622882224,0.9021837881489956,,,,
+standard,original,clean,oldest_release,TF-IDF + bytecode cascade,376,0.6212528530400251,0.899794744103099,,,,
+standard,original,obfuscated,oldest_release,Bytecode n-gram,376,0.555569802069971,0.8932669336114945,0.5901753395446648,26.0,9.0,0.005988120567053557
+standard,original,obfuscated,oldest_release,TF-IDF + bytecode mean,376,0.5775931565643005,0.8943100373498436,0.6018145005844959,9.0,2.0,0.0654296875
+standard,original,obfuscated,oldest_release,TF-IDF + bytecode stacked LR,376,0.5243694966442537,0.8866045290891349,,,,
+standard,original,obfuscated,oldest_release,TF-IDF + bytecode cascade,376,0.5071235797276464,0.8697129782294156,,,,
+standard,original,clean,newest_release,Bytecode n-gram,436,0.6717647018863652,0.9031373963216733,0.6698733182389947,1.0,1.0,1.0
+standard,original,clean,newest_release,TF-IDF + bytecode mean,436,0.7100473803326689,0.9184998196898666,0.7019205897252283,0.0,2.0,0.5
+standard,original,clean,newest_release,TF-IDF + bytecode stacked LR,436,0.7019205897252283,0.9196057218415675,,,,
+standard,original,clean,newest_release,TF-IDF + bytecode cascade,436,0.6960010794130439,0.9238369996393797,,,,
+standard,original,obfuscated,newest_release,Bytecode n-gram,436,0.6717647018863652,0.9032335617261691,0.6657386657917558,0.0,1.0,1.0
+standard,original,obfuscated,newest_release,TF-IDF + bytecode mean,436,0.6665617160436943,0.9143887486476739,0.6689220663521347,1.0,1.0,1.0
+standard,original,obfuscated,newest_release,TF-IDF + bytecode stacked LR,436,0.6038548847823757,0.910421925712225,,,,
+standard,original,obfuscated,newest_release,TF-IDF + bytecode cascade,436,0.5798783427151698,0.8971030171895661,,,,
+standard,original,clean,via_ir,Bytecode n-gram,400,0.0,0.5817410714285715,0.6749263711465145,244.0,21.0,2.4730454276988123e-49
+standard,original,clean,via_ir,TF-IDF + bytecode mean,400,0.6336244078329801,0.9219642857142858,0.704556909447121,38.0,11.0,0.00014197068519905542
+standard,original,clean,via_ir,TF-IDF + bytecode stacked LR,400,0.6362830723298835,0.9210119047619048,,,,
+standard,original,clean,via_ir,TF-IDF + bytecode cascade,400,0.6737076040089028,0.9225595238095237,,,,
+standard,original,obfuscated,via_ir,Bytecode n-gram,400,0.0,0.5854017857142857,0.6702578662976233,243.0,21.0,4.5558681260860686e-49
+standard,original,obfuscated,via_ir,TF-IDF + bytecode mean,400,0.3653620962255305,0.9008928571428573,0.664854680386433,139.0,16.0,1.1755851239034877e-25
+standard,original,obfuscated,via_ir,TF-IDF + bytecode stacked LR,400,0.5268165251413672,0.901547619047619,,,,
+standard,original,obfuscated,via_ir,TF-IDF + bytecode cascade,400,0.4960282301242034,0.9002976190476191,,,,
+standard,nocommstr,clean,optimizer,TF-IDF + bytecode mean,913,0.5859007965029918,0.900908057882405,0.6430178343004462,76.0,28.0,2.736780589985052e-06
+standard,nocommstr,clean,optimizer,TF-IDF + bytecode stacked LR,913,0.613996640162562,0.9019387991110486,,,,
+standard,nocommstr,clean,optimizer,TF-IDF + bytecode cascade,913,0.6232442170600904,0.902889092243798,,,,
+standard,nocommstr,obfuscated,optimizer,TF-IDF + bytecode mean,913,0.46698222197868516,0.8601661253180214,0.6121231378153346,188.0,56.0,7.349522861597957e-18
+standard,nocommstr,obfuscated,optimizer,TF-IDF + bytecode stacked LR,913,0.4889111711010096,0.8536246895206299,,,,
+standard,nocommstr,obfuscated,optimizer,TF-IDF + bytecode cascade,913,0.4836699020828647,0.8150297155154209,,,,
+standard,nocommstr,clean,oldest_release,TF-IDF + bytecode mean,376,0.622643166254366,0.9116726673172044,0.6500011584999096,8.0,1.0,0.0390625
+standard,nocommstr,clean,oldest_release,TF-IDF + bytecode stacked LR,376,0.6302431796316432,0.9108987516403646,,,,
+standard,nocommstr,clean,oldest_release,TF-IDF + bytecode cascade,376,0.6413813956281165,0.9115380732864498,,,,
+standard,nocommstr,obfuscated,oldest_release,TF-IDF + bytecode mean,376,0.614230536720358,0.8981796157340421,0.5696273703668415,13.0,14.0,1.0
+standard,nocommstr,obfuscated,oldest_release,TF-IDF + bytecode stacked LR,376,0.6378463332137221,0.8871429052121539,,,,
+standard,nocommstr,obfuscated,oldest_release,TF-IDF + bytecode cascade,376,0.47868187591054445,0.8257343786803055,,,,
+standard,nocommstr,clean,newest_release,TF-IDF + bytecode mean,436,0.7261436437530826,0.9205673758865248,0.7261436437530826,1.0,1.0,1.0
+standard,nocommstr,clean,newest_release,TF-IDF + bytecode stacked LR,436,0.7280872881153816,0.9220338983050848,,,,
+standard,nocommstr,clean,newest_release,TF-IDF + bytecode cascade,436,0.7409921608057116,0.9278519052770766,,,,
+standard,nocommstr,obfuscated,newest_release,TF-IDF + bytecode mean,436,0.6744824815567699,0.919798052650559,0.6834605320246059,5.0,3.0,0.7265625
+standard,nocommstr,obfuscated,newest_release,TF-IDF + bytecode stacked LR,436,0.684408430897463,0.9166245943021998,,,,
+standard,nocommstr,obfuscated,newest_release,TF-IDF + bytecode cascade,436,0.62787336552774,0.8823175862483472,,,,
+standard,nocommstr,clean,via_ir,TF-IDF + bytecode mean,400,0.5891883036371794,0.9343452380952381,0.7342132112406856,51.0,7.0,2.4021645783633976e-09
+standard,nocommstr,clean,via_ir,TF-IDF + bytecode stacked LR,400,0.6737076040089028,0.9340476190476192,,,,
+standard,nocommstr,clean,via_ir,TF-IDF + bytecode cascade,400,0.7117411408385369,0.9313690476190476,,,,
+standard,nocommstr,obfuscated,via_ir,TF-IDF + bytecode mean,400,0.17647791218103678,0.8299404761904762,0.6837830545568984,222.0,26.0,5.748095994647869e-40
+standard,nocommstr,obfuscated,via_ir,TF-IDF + bytecode stacked LR,400,0.46471806813270355,0.8558928571428571,,,,
+standard,nocommstr,obfuscated,via_ir,TF-IDF + bytecode cascade,400,0.45750901087167756,0.8361607142857144,,,,

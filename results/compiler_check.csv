@@ -1,0 +1,6 @@
+model,AUC,MCC,n
+release + log length,0.5878158844765343,0.17849431841375296,914
+bytecode model,0.8650345968712394,0.5878301965387868,914
+bytecode + release + log length (stacked),0.866255515443241,0.5726001865766805,914
+"release + log length (standard split, unmodified)",0.6214425391095066,0.1901325892702685,914
+"release + log length (standard split, renamed)",0.6214375250701966,0.1901325892702685,914

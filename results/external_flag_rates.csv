@@ -1,0 +1,43 @@
+variant,condition,model_group,flagged: all external (n=61),flagged: reviewed clean (n=39),flagged: clean or close to clean (n=40),flagged: warning signs or scam reports (n=21),"flagged: compiled, reviewed clean (n=27)","flagged: compiled, warning signs or scam reports (n=18)","flagged: compiled, all (n=45)",false-positive rate: legitimate training projects (out of fold),recall: rug-pull training projects (out of fold)
+-,clean,Bytecode n-gram (0.5),0.639,0.615,0.625,0.667,0.444,0.611,0.511,0.244,0.791
+-,obfuscated,Bytecode n-gram (0.5),0.639,0.615,0.625,0.667,0.444,0.611,0.511,0.244,0.789
+original,clean,TF-IDF (tuned threshold),0.426,0.333,0.325,0.619,0.444,0.722,0.556,0.172,0.812
+original,clean,TF-IDF + Forta/CRPWarner cascade,0.443,0.385,0.375,0.571,0.481,0.667,0.556,0.149,0.807
+original,clean,TF-IDF + bytecode cascade,0.426,0.333,0.325,0.619,0.444,0.722,0.556,0.157,0.816
+original,clean,TF-IDF + bytecode mean,0.459,0.41,0.4,0.571,0.481,0.667,0.556,0.154,0.796
+original,clean,TF-IDF + bytecode stacked LR,0.426,0.359,0.35,0.571,0.444,0.667,0.533,0.165,0.798
+original,obfuscated,TF-IDF (tuned threshold),0.262,0.205,0.2,0.381,0.296,0.444,0.356,0.111,0.642
+original,obfuscated,TF-IDF + Forta/CRPWarner cascade,0.197,0.128,0.125,0.333,0.185,0.389,0.267,0.09,0.623
+original,obfuscated,TF-IDF + bytecode cascade,0.246,0.205,0.2,0.333,0.296,0.389,0.333,0.116,0.651
+original,obfuscated,TF-IDF + bytecode mean,0.344,0.282,0.275,0.476,0.407,0.556,0.467,0.129,0.756
+original,obfuscated,TF-IDF + bytecode stacked LR,0.311,0.256,0.25,0.429,0.37,0.5,0.422,0.113,0.72
+original,clean,CodeBERT (tuned threshold),0.354,0.292,0.285,0.486,0.319,0.567,0.418,0.185,0.82
+original,clean,CodeBERT + Forta/CRPWarner cascade,0.37,0.313,0.305,0.495,0.363,0.578,0.449,0.167,0.823
+original,clean,CodeBERT + bytecode cascade,0.364,0.318,0.31,0.467,0.341,0.544,0.422,0.146,0.814
+original,clean,CodeBERT + bytecode mean,0.462,0.4,0.39,0.6,0.4,0.7,0.52,0.192,0.84
+original,clean,CodeBERT + bytecode stacked LR,0.384,0.328,0.32,0.505,0.348,0.589,0.444,0.165,0.808
+original,obfuscated,CodeBERT (tuned threshold),0.787,0.779,0.78,0.8,0.844,0.878,0.858,0.767,0.975
+original,obfuscated,CodeBERT + Forta/CRPWarner cascade,0.751,0.733,0.72,0.81,0.807,0.867,0.831,0.685,0.963
+original,obfuscated,CodeBERT + bytecode cascade,0.777,0.774,0.775,0.781,0.807,0.833,0.818,0.591,0.949
+original,obfuscated,CodeBERT + bytecode mean,0.79,0.785,0.79,0.79,0.785,0.811,0.796,0.571,0.958
+original,obfuscated,CodeBERT + bytecode stacked LR,0.757,0.754,0.755,0.762,0.756,0.811,0.778,0.519,0.948
+nocommstr,clean,TF-IDF (tuned threshold),0.459,0.41,0.4,0.571,0.519,0.667,0.578,0.147,0.786
+nocommstr,clean,TF-IDF + Forta/CRPWarner cascade,0.459,0.436,0.425,0.524,0.481,0.611,0.533,0.144,0.798
+nocommstr,clean,TF-IDF + bytecode cascade,0.541,0.513,0.5,0.619,0.556,0.722,0.622,0.219,0.873
+nocommstr,clean,TF-IDF + bytecode mean,0.459,0.385,0.375,0.619,0.481,0.722,0.578,0.162,0.809
+nocommstr,clean,TF-IDF + bytecode stacked LR,0.475,0.41,0.4,0.619,0.519,0.722,0.6,0.162,0.805
+nocommstr,obfuscated,TF-IDF (tuned threshold),0.262,0.282,0.275,0.238,0.259,0.278,0.267,0.201,0.66
+nocommstr,obfuscated,TF-IDF + Forta/CRPWarner cascade,0.164,0.154,0.15,0.19,0.222,0.222,0.222,0.082,0.412
+nocommstr,obfuscated,TF-IDF + bytecode cascade,0.607,0.59,0.575,0.667,0.556,0.667,0.6,0.391,0.899
+nocommstr,obfuscated,TF-IDF + bytecode mean,0.508,0.487,0.475,0.571,0.444,0.611,0.511,0.198,0.809
+nocommstr,obfuscated,TF-IDF + bytecode stacked LR,0.508,0.487,0.475,0.571,0.444,0.611,0.511,0.188,0.789
+nocommstr,clean,CodeBERT (tuned threshold),0.407,0.344,0.335,0.543,0.37,0.633,0.476,0.162,0.789
+nocommstr,clean,CodeBERT + Forta/CRPWarner cascade,0.426,0.349,0.34,0.59,0.393,0.689,0.511,0.161,0.805
+nocommstr,clean,CodeBERT + bytecode cascade,0.43,0.385,0.375,0.533,0.385,0.622,0.48,0.153,0.819
+nocommstr,clean,CodeBERT + bytecode mean,0.495,0.441,0.43,0.619,0.444,0.7,0.547,0.191,0.845
+nocommstr,clean,CodeBERT + bytecode stacked LR,0.42,0.379,0.37,0.514,0.37,0.6,0.462,0.158,0.815
+nocommstr,obfuscated,CodeBERT (tuned threshold),0.967,0.954,0.955,0.99,0.985,1.0,0.991,0.956,0.993
+nocommstr,obfuscated,CodeBERT + Forta/CRPWarner cascade,0.964,0.954,0.955,0.981,0.985,1.0,0.991,0.93,0.988
+nocommstr,obfuscated,CodeBERT + bytecode cascade,0.964,0.949,0.95,0.99,0.97,1.0,0.982,0.895,0.984
+nocommstr,obfuscated,CodeBERT + bytecode mean,0.957,0.938,0.94,0.99,0.956,1.0,0.973,0.87,0.985
+nocommstr,obfuscated,CodeBERT + bytecode stacked LR,0.948,0.923,0.925,0.99,0.933,1.0,0.96,0.811,0.976

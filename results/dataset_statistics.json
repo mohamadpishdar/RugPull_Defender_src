@@ -1,0 +1,64 @@
+{
+ "projects": 954,
+ "rug_pulls": 565,
+ "legitimate": 389,
+ "chains": {
+  "ETH": 604,
+  "BSC": 305,
+  "POLYGON": 24,
+  "ARBI": 12,
+  "FANTOM": 4,
+  "BASE": 2,
+  "CRONO": 1,
+  "FTM": 1,
+  "SNOW": 1
+ },
+ "start_years": {
+  "2002": 1,
+  "2013": 1,
+  "2014": 3,
+  "2015": 4,
+  "2016": 3,
+  "2017": 37,
+  "2018": 53,
+  "2019": 39,
+  "2020": 77,
+  "2021": 241,
+  "2022": 150,
+  "2023": 225,
+  "2024": 119,
+  "2025": 1
+ },
+ "with_bytecode": 914,
+ "near_duplicate_groups": 626,
+ "groups_with_more_than_one": 106,
+ "contracts_in_such_groups": 434,
+ "largest_group": 27,
+ "groups_with_both_labels": 21,
+ "share_comments_strings_identical_after_renaming": 0.6708595387840671,
+ "crpwarner_timeouts": {
+  "clean": 258,
+  "obfuscated": 262
+ },
+ "share_of_characters_in_comments_and_strings": 0.45191549809342324,
+ "share with t.me links (rug pulls, legitimate)": [
+  0.12743362831858407,
+  0.007712082262210797
+ ],
+ "share with OpenZeppelin (rug pulls, legitimate)": [
+  0.5292035398230088,
+  0.7455012853470437
+ ],
+ "share with web links (rug pulls, legitimate)": [
+  0.7008849557522124,
+  0.9177377892030848
+ ],
+ "crpwarner_any_flag_share": 0.3668763102725367,
+ "crpwarner_hidden_mint (legitimate, rug pulls)": [
+  93,
+  150
+ ],
+ "start_dates_before_2016": 9,
+ "first_transfer_available": 910,
+ "start_and_first_transfer_more_than_365_days_apart": 202
+}
